@@ -1,415 +1,254 @@
-
 <div align="center">
 
-# 👋 Hi, I'm Harshit Singh
+<img src="assets/header.svg" width="100%" alt="Harshit Singh, Software Engineer, AI Infrastructure, Distributed Systems" />
 
-### AI/ML Engineer | Systems Architect | Open Source Contributor
+<p>
+  <a href="mailto:ashoka0402har@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0E7C9E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/harshit-singh-a830b3285/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/ashoka0402"><img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/ashoka0402"><img src="https://img.shields.io/badge/LEETCODE-1600%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/ashoka0402"><img src="https://img.shields.io/badge/CODEFORCES-1200%2B-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Deep+Learning+%26+Computer+Vision+Enthusiast;Building+Production-Grade+ML+Systems;Distributed+Systems+%26+Microservices+Architect;Competitive+Programmer+%7C+Hackathon+Finalist" alt="Typing SVG" />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ashoka0402&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/ashoka0402?label=Followers&style=for-the-badge&color=00D9FF" alt="followers" />
-  <img src="https://img.shields.io/github/stars/ashoka0402?label=Stars&style=for-the-badge&color=00D9FF" alt="stars" />
+<p>
+  <img src="https://img.shields.io/github/followers/ashoka0402?label=Followers&style=flat-square&color=0E7C9E" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ashoka0402?label=Stars&style=flat-square&color=0E7C9E" alt="Stars" />
 </p>
 
 </div>
 
----
-![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)
-## 🎯 About Me
+<img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="100%" alt="Matrix animation" />
 
-```python
-class HarshitSingh:
-    def __init__(self):
-        self.role = "AI/ML Engineer & Systems Architect"
-        self.education = "B.Tech CSE @ BVDUCOE Pune (CGPA: 8.04)"
-        self.location = "Pune, Maharashtra, India"
-        self.current_focus = ["Deep Learning", "LLMs", "Distributed Systems"]
-        self.achievements = {
-            "hackathons": ["Smart India Hackathon 2024 Finalist",
-                          "PAN-IIT Imagine Hackathon 2025 Finalist"],
-            "competitive_programming": {
-                "codeforces": "1200+",
-                "leetcode": "1600+"
-            },
-            "open_source": "CERN HSF & GSoC-Affiliated Contributor"
-        }
-    
-    def get_current_work(self):
-        return [
-            " Contributing to CERN HSF scientific computing projects",
-            " Building LLM-powered automation systems",
-            " Researching advanced computer vision & NLP architectures",
-            " Designing high-performance distributed systems"
-        ]
-    
-    def get_expertise(self):
-        return {
-            "ai_ml": ["PyTorch", "TensorFlow", "Transformers", "OpenCV", "Scikit-learn"],
-            "backend": ["Node.js", "Next.js", "Microservices", "REST APIs", "WebSockets"],
-            "databases": ["MongoDB", "PostgreSQL", "Redis", "Firebase"],
-            "devops": ["Docker", "Linux", "Git", "CI/CD"],
-            "languages": ["Python", "C++", "JavaScript", "TypeScript", "Java"]
-        }
-```
+<div align="center">
+  <img src="assets/terminal.svg" width="85%" alt="Terminal card: whoami, focus areas and current work" />
+</div>
 
----
+<br/>
 
-##  Achievements & Recognition
+<img src="assets/metrics.svg" width="100%" alt="Key numbers: 50% less labeling time, 50+ workflows, 5 resilience mechanisms, 10+ Prometheus metrics, 2x hackathon finalist" />
+
+<br/><br/>
+
+<img src="assets/section-about.svg" width="100%" alt="About" />
+
+I'm a final-year Computer Science student and software engineer interested in the intersection of **AI infrastructure, backend engineering, and distributed systems**. My work spans human-feedback data pipelines for LLM post-training, retrieval systems, agentic tooling, and fault-tolerant backends.
+
+What interests me most is the engineering behind the intelligence: how systems coordinate work, handle failures, manage state, and remain observable as complexity grows.
 
 <div align="center">
 
-|  Achievement |  Impact |
-|:---|:---|
-| **Smart India Hackathon 2024** | 🥈 Finalist among 15,000+ teams nationwide |
-| **PAN-IIT Imagine Hackathon 2025** | 🥈 Finalist - Led cross-functional engineering team |
-| **Competitive Programming** | 💻 Codeforces 1200+ • LeetCode 1600+ • Regular Contests |
-| **Production Systems** | ⚡ Built systems processing 250+ jobs/day with 99% uptime |
+|                         |                                                                                           |
+| :---------------------- | :---------------------------------------------------------------------------------------- |
+| **Currently building**  | Runspell, agentic workflow automation                                                     |
+| **Industry experience** | AI Backend Engineering Intern, Ethara AI (2026)                                           |
+| **Education**           | B.Tech CSE, Bharati Vidyapeeth (DU) College of Engineering, Pune, 2023 to 2027, CGPA 8.30 |
+| **Recognition**         | Smart India Hackathon 2024 and PAN-IIT Imagine Hackathon 2025 finalist                    |
+| **Interested in**       | Backend engineering, AI infrastructure, workflow orchestration, distributed systems       |
+| **Based in**            | Pune, India                                                                               |
 
 </div>
 
----
+> **Engineering philosophy:** Make intelligence useful. Make execution reliable. Make failures understandable.
 
-## 🚀 Featured Projects
-
-### 🤖 [SaaS Automation Builder](https://github.com/ashoka0402) - Production AI Workflow Engine
-<img align="right" width="150" src="https://img.shields.io/badge/Status-Active-blue?style=for-the-badge"/>
-
-**Event-driven multi-tenant automation platform with LLM-powered workflow generation**
-
--  Processes **250+ automated jobs per day** with p99 latency <100ms
--  **LLM-assisted workflow creation** reducing manual setup time by 40%
--  Multi-tenant RBAC with PostgreSQL isolation across 15+ organizations
--  Fault-tolerant execution engine achieving **99% successful job completion**
--  Built with: `Next.js 14` `Bun` `Clerk Auth` `Neon Postgres` `OpenAI API` `Stripe`
-
-**Key ML Features:**
-- Natural language to workflow conversion using GPT-4
-- Intelligent error detection and auto-recovery suggestions
-- Predictive scheduling based on historical execution patterns
-
----
-
-### 🔧 [MiniGit](https://github.com/ashoka0402) - ML-Enhanced Version Control System
-<img align="right" width="150" src="https://img.shields.io/badge/Status-Production-success?style=for-the-badge"/>
-
-**Lightweight distributed VCS with AI-powered commit intelligence**
-
--  Manages **20K+ objects** with O(1) SHA-1 hash lookups
--  Zlib compression achieving **~35% storage reduction** via content deduplication
--  Commit DAG supporting efficient traversal over **6K+ commits**
--  **LLM-powered commit summarization** reducing manual effort by 40%
--  Built with: `C++` `File Systems` `DAGs` `NLP` `OpenAI API`
-
-**ML Integration:**
-- Automatic commit message generation from code diffs
-- Semantic code change analysis using transformer models
-- Intelligent merge conflict prediction
-
----
-
-###  [Distributed Rate Limiter](https://github.com/ashoka0402) - High-Performance Traffic Control
-<img align="right" width="150" src="https://img.shields.io/badge/Status-Production-success?style=for-the-badge"/>
-
-**Redis-backed rate limiting system with ML-based anomaly detection**
-
--  Enforces limits on **4K+ requests/minute** with O(1) token bucket validation
--  Deployed across 3 microservices with **p99 overhead <7ms**
--  Blocks **80%+ burst traffic** during DDoS-like spikes
--  **ML-powered anomaly detection** for traffic pattern analysis
--  Built with: `Node.js` `Redis` `Distributed Systems` `TensorFlow`
-
-**Advanced Features:**
-- Real-time traffic pattern learning using time-series analysis
-- Adaptive rate limiting based on historical request patterns
-- Automated threat detection with minimal false positives
-
----
-
-##  AI/ML Expertise
+<img src="assets/section-runspell.svg" width="100%" alt="In the making" />
 
 <div align="center">
 
-### Deep Learning & Neural Networks
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="assets/runspell-banner.svg" width="100%" alt="RUNSPELL: Intelligence meets reliable execution" />
 
-### Computer Vision & NLP
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
-<img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge" />
-
-### MLOps & Deployment
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
-<img src="https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-
-</div>
-
----
-
-##  Tech Stack
-
-<details open>
-<summary><b>Languages</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/STATUS-IN%20ACTIVE%20DEVELOPMENT-0E7C9E?style=for-the-badge" alt="In active development" />
+  <img src="https://img.shields.io/badge/FOCUS-AGENTIC%20AUTOMATION-12233D?style=for-the-badge" alt="Agentic automation" />
+  <img src="https://img.shields.io/badge/ENGINEERING-RELIABILITY%20FIRST-12233D?style=for-the-badge" alt="Reliability first" />
 </p>
-</details>
 
-<details open>
-<summary><b>Backend & Systems</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge" />
+**What if AI could execute real work as reliably as traditional software?**
+
+</div>
+
+Runspell is my most ambitious engineering project yet: a visual workflow automation platform that brings together AI agents, browser automation, deterministic logic, and durable execution.
+
+I'm building it around a problem that genuinely excites me: **AI agents can reason about what to do, but reliably carrying out that work is a different engineering challenge altogether.** Rather than creating another chatbot or a thin wrapper around an LLM, I want to build the infrastructure that lets intelligent systems execute real tasks with predictable behavior, recover from failures, and earn users' trust.
+
+<div align="center">
+  <img src="assets/runspell-architecture.svg" width="100%" alt="Runspell architecture: visual workflow, execution engine, deterministic actions and AI browser agents, verification, recovery loop and flight recorder" />
+</div>
+
+<br/>
+
+| Engineering focus           | What I'm building and exploring                                                                             |
+| :-------------------------- | :---------------------------------------------------------------------------------------------------------- |
+| **Hybrid Execution**        | Combine deterministic steps with adaptive AI reasoning, using each where it is most effective.              |
+| **GHOST Protocol**          | Explore safe pre-execution checks and validation before workflows perform real actions.                     |
+| **Flight Recorder**         | Make agent decisions, execution events, failures, and recovery attempts traceable.                          |
+| **Durable Orchestration**   | Design checkpointing, retry policies, idempotency, and failure recovery for long-running workflows.         |
+| **Visual Workflow Runtime** | Build a composable node-based editor with browser actions, API integrations, logic, triggers, and AI steps. |
+| **Human-in-the-loop**       | Incorporate verification and approval boundaries for sensitive or ambiguous actions.                        |
+
+<div align="center">
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React%20Flow-12233D?style=flat-square" alt="React Flow" />
+  <img src="https://img.shields.io/badge/Trigger.dev-12233D?style=flat-square" alt="Trigger.dev" />
+  <img src="https://img.shields.io/badge/Stagehand-12233D?style=flat-square" alt="Stagehand" />
+  <img src="https://img.shields.io/badge/Liveblocks-12233D?style=flat-square" alt="Liveblocks" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
-</details>
 
-<details open>
-<summary><b>🗄️ Databases</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<sub>Currently focused on the execution engine, reliability mechanisms, and bringing Runspell to its first real users.</sub>
+
+</div>
+
+<br/>
+
+<img src="assets/section-experience.svg" width="100%" alt="Experience" />
+
+### AI Backend Engineering Intern | Ethara AI
+
+`Remote` `2026`
+
+- Built FastAPI backend infrastructure for an **RLHF data collection platform**, powering human feedback pipelines for LLM post-training across image comparison, object labeling, and multimodal evaluation tasks.
+- Implemented scalable **annotation APIs, task orchestration, and dataset management** supporting multiple annotation schemas.
+- Integrated **YOLO-assisted pre-annotations**, reducing manual labeling time by approximately **50%** while maintaining human-in-the-loop quality control.
+- Worked with ML engineers to deliver production-ready pipelines for collecting, validating, and exporting high-quality human preference data for downstream model training.
+
+<img src="assets/section-projects.svg" width="100%" alt="Selected engineering projects" />
+
+### [Adaptive L7 Load Balancer](https://github.com/ashoka0402/Adaptive-L7-Load-Balancer)
+
+<sub>FAULT-TOLERANT ASYNC REVERSE PROXY</sub>
+
+An asynchronous Layer 7 HTTP load balancer in Python that routes traffic based on backend performance.
+
+- Four strategies: Round Robin, Weighted Round Robin, Least Connections, and Latency-Aware.
+- Resolved routing instability by scoring backends on **EWMA latency combined with active connections**.
+- **Five resilience mechanisms:** passive health checks, circuit breakers, bounded backpressure, controlled retries, and connection pooling.
+- Load-tested with 100 concurrent requests across 3 backends, instrumented with 10+ Prometheus metrics.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/asyncio-1F3A5F?style=flat-square" alt="asyncio" />
+  <img src="https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&logo=aiohttp&logoColor=white" alt="aiohttp" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
 </p>
-</details>
 
-<details open>
-<summary><b>Frontend & Tools</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+---
+
+### [PR Review Agent](https://github.com/ashoka0402)
+
+<sub>AGENTIC AI CODE REVIEWER</sub>
+
+A FastAPI GitHub App that reviews pull requests automatically through webhooks.
+
+- Combines diff parsing, Bandit security scanning, and complexity checks with LLM reasoning to produce inline comments and risk scores.
+- **Agentic refine loop:** the LLM re-checks its confidence and improves the review over a few bounded iterations before posting.
+- Eliminated duplicate reviews from rapid webhook events with a queue and an idempotency check on PR and commit SHA.
+- Dockerized with logging and metrics for reliable concurrent processing.
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Bandit-1F3A5F?style=flat-square" alt="Bandit" />
+  <img src="https://img.shields.io/badge/GitHub%20Apps-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Apps" />
 </p>
-</details>
 
 ---
 
-##  Current Focus Areas
+### [GraphRAG vs Simple RAG](https://github.com/ashoka0402)
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
+<sub>COMPARATIVE RETRIEVAL SYSTEM</sub>
 
-###  Deep Learning Research
-- Advanced transformer architectures
-- Computer vision for real-time systems
-- Neural architecture search (NAS)
-- Model compression & quantization
-- Transfer learning optimization
+A benchmark of vector RAG against knowledge-graph RAG to determine when GraphRAG justifies its added complexity.
 
-</td>
-<td align="center" width="50%">
+- Two pipelines on **identical ingestion**, isolating retrieval method as the only variable.
+- ChromaDB, BM25, Reciprocal Rank Fusion, and cross-encoder reranking; graph built with spaCy NER and NetworkX.
+- Local, Global, and Hybrid modes, with a **query classifier** routing simple queries to Simple RAG and relational ones to the graph pipeline.
+- Evaluated with RAGAS and custom graph metrics.
 
-###  Production ML Systems
-- LLM fine-tuning & deployment
-- Real-time inference optimization
-- MLOps pipeline automation
-- Distributed training systems
-- Edge AI & model optimization
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/NetworkX-1F3A5F?style=flat-square" alt="NetworkX" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
-</td>
-</tr>
-</table>
+<br/>
 
----
-
-##  GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ashoka0402&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashoka0402&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashoka0402&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ashoka0402&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF" alt="Contribution Graph" />
-</div>
-
----
-
-##  Coding Profiles & Achievements
+<img src="assets/section-toolkit.svg" width="100%" alt="Technical toolkit" />
 
 <div align="center">
 
-| Platform | Rating | Badge |
-|:---:|:---:|:---:|
-| **LeetCode** | 1600+ | <img src="https://img.shields.io/badge/LeetCode-1600+-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /> |
-| **Codeforces** | 1200+ | <img src="https://img.shields.io/badge/Codeforces-1200+-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /> |
-| **GitHub** | Active Contributor | <img src="https://img.shields.io/badge/Open%20Source-CERN%20HSF-00D9FF?style=for-the-badge&logo=github&logoColor=white" /> |
+<img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,fastapi,nextjs,nodejs,redis,docker,postgres,mysql,mongodb,linux,git,prometheus&perline=8&theme=dark" alt="Skills" />
+
+<br/><br/>
+
+| Category                | Technologies                                                                                                                     |
+| :---------------------- | :------------------------------------------------------------------------------------------------------------------------------- |
+| **Languages**           | Python, C++, SQL                                                                                                                 |
+| **Machine Learning**    | Scikit-learn, TensorFlow, PyTorch, CNNs, Transformers, Computer Vision, NLP                                                      |
+| **Generative AI**       | LLMs, Prompt Engineering, RAG, GraphRAG, LangChain, LangGraph, RLHF, Embeddings, ChromaDB, FAISS, Hugging Face, Vector Databases |
+| **Backend and Systems** | FastAPI, REST APIs, WebSockets, Redis, Microservices, Docker, Linux, Git                                                         |
+| **Databases**           | PostgreSQL, MySQL, MongoDB                                                                                                       |
 
 </div>
 
----
+<br/>
 
-##  Education & Coursework
+<img src="assets/section-education.svg" width="100%" alt="Education and recognition" />
 
-<div align="center">
+**Bharati Vidyapeeth (DU) College of Engineering, Pune**
+B.Tech in Computer Science and Engineering | 2023 to 2027 | CGPA 8.30
 
-** B.Tech in Computer Science & Engineering** • *Expected 2027*  
-**Bharati Vidyapeeth (DU) College of Engineering, Pune** • **CGPA: 8.04/10**
-
-</div>
-** Relevant Coursework:**
-- Data Structures & Algorithms • Computer Networks • Operating Systems
-- Database Management Systems • Software Engineering • Machine Learning
-- Computer Vision • Natural Language Processing • Distributed Systems
-
----
-
-##  Professional Experience
-
-###  Open Source Contributor – CERN HSF & GSoC-Affiliated Organizations
-**Remote** • *2025*
-
--  Contributing to CERN's High-Energy Physics software stack using **C++ and Python**
--  **10+ reviewed pull requests** merged across 50K+ LOC scientific computing codebases
--  Collaborating with international maintainers on performance optimization and feature development
--  Following CI/CD best practices with automated testing and code review workflows
--  Focus areas: Scientific computing, distributed systems, and performance-critical algorithms
-
----
-
-##  What I'm Currently Working On
-
-```javascript
-const currentProjects = {
-  learning: [
-    " Advanced PyTorch techniques for production ML",
-    " Large Language Model fine-tuning & optimization",
-    " React Native for cross-platform AI applications",
-    " Generative AI architectures (GANs, Diffusion Models)"
-  ],
-  building: [
-    " ISL (Indian Sign Language) Translation System using Computer Vision",
-    " Real-time object detection pipeline with YOLO & TensorRT",
-    " Custom transformer architecture for domain-specific NLP",
-    " Scalable microservices architecture with ML inference endpoints"
-  ],
-  contributing: [
-    " CERN HSF scientific computing projects",
-    " Open source ML libraries and frameworks",
-    " Technical documentation for AI/ML tools"
-  ]
-};
-```
-
----
-
-##  Highlighted Projects & Impact
+- Smart India Hackathon 2024: Finalist
+- PAN-IIT Imagine Hackathon 2025: Finalist
+- Competitive programming: Codeforces 1200+ | LeetCode 1600+
 
 <div align="center">
 
-| Project | Technology Stack | Impact Metrics |
-|:---|:---|:---|
-| **SaaS Automation Platform** | Next.js, LLMs, PostgreSQL | 250+ jobs/day, 99% uptime |
-| **MiniGit VCS** | C++, NLP, File Systems | 20K+ objects, 35% storage saved |
-| **Rate Limiter Service** | Node.js, Redis | 4K+ req/min, <7ms p99 latency |
-| **ISL Translation** | PyTorch, OpenCV | Real-time inference at 30 FPS |
+<p>
+  <img src="https://img.shields.io/badge/Smart%20India%20Hackathon%202024-Finalist-0E7C9E?style=for-the-badge" alt="SIH finalist" />
+  <img src="https://img.shields.io/badge/PAN--IIT%20Imagine%202025-Finalist-0E7C9E?style=for-the-badge" alt="PAN-IIT finalist" />
+</p>
 
 </div>
 
----
-
-##  Let's Connect & Collaborate
+<img src="assets/section-activity.svg" width="100%" alt="GitHub activity" />
 
 <div align="center">
-
-<a href="mailto:ashoka0402har@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ashoka0402har@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/harshit-singh-a830b3285/">
-  <img src="https://img.shields.io/badge/LinkedIn-Harshit%20Singh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/ashoka0402">
-  <img src="https://img.shields.io/badge/GitHub-ashoka0402-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://leetcode.com/ashoka0402">
-  <img src="https://img.shields.io/badge/LeetCode-ashoka0402-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-
-<a href="https://codeforces.com/profile/ashoka0402">
-  <img src="https://img.shields.io/badge/Codeforces-ashoka0402-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
-
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ashoka0402&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&cache_seconds=86400" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashoka0402&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&cache_seconds=86400" alt="Top languages" />
 </div>
 
----
-
-##  Fun Facts
-
 <div align="center">
-
-```python
-fun_facts = {
-    "motto": "I'm a proud jack of all trades — on a mission to master them all",
-    "coding_style": "Clean, efficient, and well-documented",
-    "debug_method": "Rubber duck debugging + strategic print statements",
-    "favorite_tech": "Anything that makes systems faster and smarter",
-    "current_obsession": "Building AI that actually solves real problems",
-    "ask_me_about": ["OpenCV", "Matplotlib", "System Design", "Competitive Programming"]
-}
-```
-
+  <img src="https://streak-stats.demolab.com/?user=ashoka0402&theme=tokyonight&hide_border=true&background=0D1117&stroke=0E7C9E&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub streak" />
 </div>
 
----
-
-##  GitHub Trophies
+<!--
+OPTIONAL: contribution snake. Enable after the "Generate Snake" workflow has run once
+(it creates the `output` branch), then uncomment this block.
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ashoka0402&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://raw.githubusercontent.com/ashoka0402/ashoka0402/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </div>
+-->
 
----
+<br/>
+
+<img src="assets/section-contact.svg" width="100%" alt="Let's connect" />
 
 <div align="center">
 
-###  Quote I Live By
+**Let's build something that works beyond the demo.**
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
+Open to internships and 2027 graduate roles in software engineering, AI infrastructure, backend engineering, and distributed systems. I welcome conversations with teams solving hard problems in agentic automation and systems engineering.
 
----
+<a href="mailto:ashoka0402har@gmail.com"><img src="https://img.shields.io/badge/ashoka0402har%40gmail.com-0E7C9E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/harshit-singh-a830b3285/"><img src="https://img.shields.io/badge/harshit--singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/ashoka0402"><img src="https://img.shields.io/badge/ashoka0402-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-###  Quick Stats
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ashoka0402&theme=tokyonight" alt="Profile Summary" />
-
----
-
-** "Building the future, one algorithm at a time"**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
