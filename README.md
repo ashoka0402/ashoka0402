@@ -19,15 +19,9 @@
 
 <img src="https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg" width="100%" alt="Matrix animation" />
 
-<div align="center">
-  <img src="assets/terminal.svg" width="85%" alt="Terminal card: whoami, focus areas and current work" />
-</div>
+
 
 <br/>
-
-<img src="assets/metrics.svg" width="100%" alt="Key numbers: 50% less labeling time, 50+ workflows, 5 resilience mechanisms, 10+ Prometheus metrics, 2x hackathon finalist" />
-
-<br/><br/>
 
 <img src="assets/section-about.svg" width="100%" alt="About" />
 
